@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Resto App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-blue-600 text-white p-4 shadow-md">
+        <h1 class="text-3xl font-bold text-center">🍽️ Mini Resto Digital</h1>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <section class="lg:col-span-1">
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h2 class="text-2xl font-semibold mb-4 text-blue-600">➕ Tambah Menu Baru</h2>
+                <form id="formMenu" class="space-y-4">
+                    <div>
+                        <label for="nama" class="block text-sm font-medium text-gray-700">Nama Makanan *</label>
+                        <input type="text" id="nama" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm p-2 border">
+                    </div>
+                    <div>
+                        <label for="harga" class="block text-sm font-medium text-gray-700">Harga (Rp) *</label>
+                        <input type="number" id="harga" required min="1" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm p-2 border">
+                    </div>
+                    <div>
+                        <label for="deskripsi" class="block text-sm font-medium text-gray-700">Deskripsi</label>
+                        <textarea id="deskripsi" rows="2" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm p-2 border"></textarea>
+                    </div>
+                    <div>
+                        <label for="foto" class="block text-sm font-medium text-gray-700">URL Foto</label>
+                        <input type="url" id="foto" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm p-2 border">
+                    </div>
+                    <button type="submit" class="w-full bg-green-500 text-white font-semibold py-2 rounded-lg hover:bg-green-600 transition">Simpan Menu</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="lg:col-span-1">
+            <h2 class="text-2xl font-semibold mb-4 text-gray-800">📜 Daftar Menu</h2>
+            <div id="menuList" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <p class="text-gray-500">Tambahkan menu pertama Anda!</p>
+            </div>
+        </section>
+
+        <section class="lg:col-span-1">
+            <div class="bg-white p-6 rounded-xl shadow-lg sticky-top">
+                <h2 class="text-2xl font-semibold mb-4 text-gray-800">🛒 Pesanan Anda</h2>
+                <ul id="orderList" class="divide-y divide-gray-200">
+                    </ul>
+                <hr class="my-4">
+                <p id="totalHarga" class="text-xl font-bold text-right mt-3 text-blue-600">
+                    Belum ada pesanan.
+                </p>
+                <button id="btnPesanSekarang" class="w-full bg-red-500 text-white font-bold py-3 rounded-lg mt-4 hover:bg-red-600 transition disabled:bg-red-300" disabled>
+                    Pesan Sekarang!
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

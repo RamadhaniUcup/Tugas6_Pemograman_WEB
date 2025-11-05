@@ -1,0 +1,16 @@
+/* Anda dapat menambahkan style kustom di sini. 
+   Saat ini, sebagian besar styling menggunakan Tailwind CSS */
+
+/* Untuk membuat kotak pesanan tetap saat di-scroll */
+.sticky-top {
+    position: sticky;
+    top: 1rem; /* Jarak dari atas */
+}
+
+/* Kustomisasi tambahan jika diperlukan */
+/* Misalnya, mengatur ukuran tombol agar seragam */
+.btn-order {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem; /* text-sm */
+    line-height: 1.25rem;
+}
